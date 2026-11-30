@@ -4,5 +4,6 @@
     signal-desktop
     tutanota-desktop
     pear-desktop
+    vectorcraft
   ];
 }
