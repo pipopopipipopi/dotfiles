@@ -7,14 +7,5 @@
       xdg-desktop-portal-gtk
       xdg-desktop-portal-gnome
     ];
-    config = {
-      common = {
-        default = [
-          "kde"
-          "gtk"
-        ];
-        "org.freedesktop.impl.portal.FileChooser" = "kde";
-      };
-    };
   };
 }
