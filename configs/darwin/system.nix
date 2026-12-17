@@ -1,7 +1,10 @@
-{
+{ username, ... }: {
   time.timeZone = "Asia/Tokyo";
 
   system = {
+    stateVersion = 5;
+    primaryUser = username;
+
     defaults = {
       menuExtraClock.Show24Hour = true;
 
