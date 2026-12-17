@@ -10,7 +10,7 @@
     ./development.nix
     ./fastfetch.nix
     ./git.nix
-    ./neovim.nix
+    # ./neovim.nix
     ./tools.nix
     ./zoxide.nix
   ];
