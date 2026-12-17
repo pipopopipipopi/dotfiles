@@ -16,7 +16,8 @@ in
       if pkgs.stdenv.hostPlatform.isDarwin then
         pkgs.ghostty-bin
       else
-        inputs.ghostty.packages.${pkgs.stdenv.hostPlatform.system}.default;
+        # inputs.ghostty.packages.${pkgs.stdenv.hostPlatform.system}.default;
+        pkgs.ghostty;
   };
 
   xdg.configFile."ghostty/config.ghostty".text =

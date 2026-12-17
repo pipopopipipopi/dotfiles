@@ -11,9 +11,7 @@ end
 
 switch (uname)
     case Darwin
-        fish_add_path /opt/homebrew/bin /Users/pipopo/.nix-profile/bin /run/current-system/sw/bin /nix/var/nix/profiles/default/bin
+        fish_add_path /opt/homebrew/bin $HOME/.nix-profile/bin /run/current-system/sw/bin /nix/var/nix/profiles/default/bin
     case Linux
     case '*'
 end
-
-zoxide init fish | source

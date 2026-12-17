@@ -2,8 +2,7 @@
   programs.firefox = {
     enable = true;
     policies = {
-      AppAutoUpdate = false;
-      DisapleAppUpate = true;
+      DisapleAppUpdate = true;
       DisableTelemetry = false;
     };
     profiles.pipopo = {

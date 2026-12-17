@@ -7,8 +7,5 @@
     # Languages
     ## C
     gcc
-
-    ## Steel
-    steel
   ];
 }

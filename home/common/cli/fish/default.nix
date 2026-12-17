@@ -1,5 +1,4 @@
 {
-  imports = [ ../starship ];
   programs.fish = {
     enable = true;
 

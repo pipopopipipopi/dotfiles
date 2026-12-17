@@ -12,5 +12,6 @@
     ./git.nix
     ./neovim.nix
     ./tools.nix
+    ./zoxide.nix
   ];
 }

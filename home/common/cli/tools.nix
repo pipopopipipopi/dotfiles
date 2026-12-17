@@ -1,19 +1,16 @@
 { pkgs, ... }: {
   home.packages = with pkgs; [
     bottom
-    docker
     dust
     eza
     fd
     fzf
     gnumake
-    lazydocker
+    libqalculate
     nh
     ripgrep
     unar
     usbtree
-    wallust
     zip
-    zoxide
   ];
 }

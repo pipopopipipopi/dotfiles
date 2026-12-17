@@ -1,6 +1,5 @@
 {
   programs.git = {
-    enable = true;
     settings = {
       user = {
         email = "puchi.maru.milk@gmail.com";
