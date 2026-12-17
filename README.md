@@ -9,31 +9,19 @@ NixOS & MacOS & home-manager configurations
 
 - **lawine**: Desktop
 
-### `modules`
+### `configs`
 
-Shared modules
+System modules
 
+- **common**: Shared between NixOS and darwin
 - **nixos**: NixOS modules
-    - **core**: General settings
-    - **desktop**: Desktop environments
-    - **programs**: Optional programs
+- **darwin**: macOS modules
 
-- **darwin**: MacOS modules
-    - **core**: General settings
-    - **desktop**: Desktop environments
-    - **programs**: Optional programs
-
-### `home-manager`
-
-- **cli**: Command-line tools
-
-- **gui**: GUI applications
-
-- **desktop**: Desktop environments
-
+### `home`
+- **common**: Shared between NixOS and darwin
 - **nixos**: NixOS settings
-
-- **darwin**: MacOS settings
+- **darwin**: macOS settings
+- **theme**: Theme generators
 
 ## :comet: Setup
 
@@ -45,20 +33,20 @@ Shared modules
 
 #### nixos modules
 
-```nix
+```sh
 nh os switch .
 reboot
 ```
 
 #### darwin modules
 
-```nix
+```sh
 nix develop
 nh darwin switch .
 ```
 
 #### home-manager
 
-```nix
+```sh
 nh home switch .
 ```
