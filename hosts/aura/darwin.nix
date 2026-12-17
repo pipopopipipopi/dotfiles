@@ -1,4 +1,4 @@
-{ pkgs, ... }: {
+{
   imports = [
     ../../configs/darwin/fonts.nix
     ../../configs/darwin/homebrew.nix
@@ -10,7 +10,6 @@
   ];
 
   environment = {
-    shells = [ pkgs.fish ];
     variables = {
       EDITOR = "hx";
     };
