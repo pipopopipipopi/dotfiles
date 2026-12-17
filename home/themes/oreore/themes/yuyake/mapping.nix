@@ -1,6 +1,5 @@
-{ palette }:
-palette
-// {
+palette:
+palette // {
   err = palette.red-warmer;
   warning = palette.yellow-warmer;
   info = palette.green;
@@ -27,9 +26,9 @@ palette
   rx-backslash = palette.green-cooler;
   rx-construct = palette.magenta;
 
-  accent-0 = palette.blue-warmer;
-  accent-1 = palette.magenta-warmer;
-  accent-2 = palette.green-cooler;
+  accent-0 = palette.magenta-warmer;
+  accent-1 = palette.magenta-cooler;
+  accent-2 = palette.red;
   accent-3 = palette.yellow-warmer;
 
   fg-prose-code = palette.magenta-warmer;
@@ -44,7 +43,7 @@ palette
   fg-prose-verbatim = palette.blue-warmer;
 
   bg-search-static = palette.bg-warning;
-  bg-search-current = palette.bg-yellow-intense;
+  bg-search-current = palette.bg-magenta-intense;
   bg-search-lazy = palette.bg-blue-intense;
   bg-search-replace = palette.bg-red-intense;
 
@@ -55,13 +54,13 @@ palette
 
   bg-space-err = palette.bg-yellow-intense;
 
-  rainbow-0 = palette.green-cooler;
-  rainbow-1 = palette.blue-faint;
-  rainbow-2 = palette.magenta;
-  rainbow-3 = palette.cyan-cooler;
-  rainbow-4 = palette.yellow-cooler;
-  rainbow-5 = palette.blue-warmer;
-  rainbow-6 = palette.green-cooler;
-  rainbow-7 = palette.magenta-cooler;
-  rainbow-8 = palette.yellow;
+  rainbow-0 = palette.magenta-warmer;
+  rainbow-1 = palette.magenta-cooler;
+  rainbow-2 = palette.red;
+  rainbow-3 = palette.blue-cooler;
+  rainbow-4 = palette.yellow-warmer;
+  rainbow-5 = palette.green-cooler;
+  rainbow-6 = palette.magenta;
+  rainbow-7 = palette.blue-warmer;
+  rainbow-8 = palette.red-cooler;
 }

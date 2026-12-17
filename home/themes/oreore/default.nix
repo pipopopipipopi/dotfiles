@@ -1,43 +1,27 @@
-{ lib, ... }:
+{ lib, pkgs, ... }:
 let
-  themeName = "yuyake";
+  theme = ./themes/yuyake;
+  colors = import (theme + "/mapping.nix") (import (theme + "/palette.nix"));
 
-  theme =
-    let
-      palette = import ./themes/${themeName}/palette.nix;
-    in
-    {
-      palette-mapping = import ./themes/${themeName}/palette-mapping.nix { inherit palette; };
-    };
-
-  apps = {
-    alacritty = {
-      path = "alacritty/themes/theme.toml";
-      text = import ./generators/alacritty.nix { inherit theme; };
-    };
-    fish = {
-      path = "fish/themes/oreore.theme";
-      text = import ./generators/fish.nix { inherit theme; };
-    };
-    ghostty = {
-      path = "ghostty/themes/oreore.conf";
-      text = import ./generators/ghostty.nix { inherit theme; };
-    };
-    helix = {
-      path = "helix/themes/oreore.toml";
-      text = import ./generators/helix.nix { inherit theme; };
-    };
-    wezterm = {
-      path = "wezterm/colors/colors.toml";
-      text = import ./generators/wezterm.nix { inherit theme; };
-    };
-    yazi = {
-      path = "yazi/theme.toml";
-      text = import ./generators/yazi.nix { inherit theme; };
-    };
+  common = {
+    "alacritty/themes/theme.toml" = import ./apps/alacritty.nix { inherit colors; };
+    "fish/themes/oreore.theme" = import ./apps/fish.nix { inherit colors; };
+    "ghostty/themes/oreore.conf" = import ./apps/ghostty.nix { inherit colors; };
+    "helix/themes/oreore.toml" = import ./apps/helix.nix { inherit colors; };
+    "wezterm/colors/colors.toml" = import ./apps/wezterm.nix { inherit colors; };
+    "yazi/theme.toml" = import ./apps/yazi.nix { inherit colors; };
   };
+
+  linux = {
+    "fuzzel/colors.ini" = import ./apps/fuzzel.nix { inherit colors; };
+    "mako/colors" = import ./apps/mako.nix { inherit colors; };
+    "niri/colors.kdl" = import ./apps/niri.nix { inherit colors; };
+    "qt5ct/colors/oreore.conf" = import ./apps/qt.nix { inherit colors; };
+    "qt6ct/colors/oreore.conf" = import ./apps/qt.nix { inherit colors; };
+  };
+
+  files = common // lib.optionalAttrs pkgs.stdenv.hostPlatform.isLinux linux;
 in
 {
-  # xdg.configFile.${apps.wezterm.path}.text = apps.wezterm.text;
-  xdg.configFile = lib.mapAttrs' (_: app: lib.nameValuePair app.path { text = app.text; }) apps;
+  xdg.configFile = lib.mapAttrs (_: text: { inherit text; }) files;
 }

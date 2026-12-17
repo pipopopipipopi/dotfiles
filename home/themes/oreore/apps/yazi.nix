@@ -1,6 +1,6 @@
-{ theme }:
+{ colors }:
 let
-  p = theme.palette-mapping;
+  p = colors;
 in
 ''
   [mgr]

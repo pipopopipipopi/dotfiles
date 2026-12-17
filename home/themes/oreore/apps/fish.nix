@@ -1,7 +1,6 @@
-{ theme }:
+{ colors }:
 let
-  p = theme.palette-mapping;
-
+  p = colors;
   format = c: builtins.replaceStrings [ "#" ] [ "" ] c;
 in
 ''
