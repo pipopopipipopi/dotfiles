@@ -35,6 +35,7 @@
     ];
     openssh.authorizedKeys.keys = [
       "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAICRLgyV9Iw8h/LNHuFAfDZrnmas875BNho09yK+Werzw"
+      "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOl3uZaQ0oSQ6tUPSos0cgsytXDvsfRJ5ysG4ZiYFmn1"
     ];
   };
 
