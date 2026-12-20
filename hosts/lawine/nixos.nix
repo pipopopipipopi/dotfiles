@@ -33,6 +33,9 @@
       "networkmanager"
       "wheel"
     ];
+    openssh.authorizedKeys.keys = [
+      "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAICRLgyV9Iw8h/LNHuFAfDZrnmas875BNho09yK+Werzw"
+    ];
   };
 
   hardware.graphics.enable = true;
