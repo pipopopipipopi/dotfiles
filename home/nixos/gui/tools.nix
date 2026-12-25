@@ -7,5 +7,7 @@
     kdePackages.okular
     qview
     mpv
+
+    audacity
   ];
 }
