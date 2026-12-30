@@ -13,4 +13,9 @@
     LC_TELEPHONE = "ja_JP.UTF-8";
     LC_TIME = "ja_JP.UTF-8";
   };
+  networking.timeServers = [
+    "time.google.com"
+    "time.cloudflare.com"
+  ];
+  services.chrony.enable = true;
 }
