@@ -15,12 +15,13 @@
     ../../configs/nixos/network.nix
     ../../configs/nixos/niri.nix
     ../../configs/nixos/nix.nix
-    ../../configs/nixos/regreet.nix
+    # ../../configs/nixos/regreet.nix
     ../../configs/nixos/remote-access.nix
     ../../configs/nixos/security.nix
     ../../configs/nixos/shell.nix
     # ../../configs/nixos/shojiwm.nix
     ../../configs/nixos/sound.nix
+    ../../configs/nixos/tuigreet.nix
     ../../configs/nixos/xdg.nix
   ];
 
