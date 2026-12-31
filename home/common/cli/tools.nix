@@ -4,6 +4,7 @@
     dust
     eza
     fd
+    ffmpeg
     fzf
     gnumake
     libqalculate
@@ -11,6 +12,7 @@
     ripgrep
     unar
     usbtree
+    yt-dlp
     zip
   ];
 }
