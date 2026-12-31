@@ -31,7 +31,7 @@ binds {
 
     Mod+Shift+Q { quit; }
 
-    Mod+Shift+L { spawn "systemctl" "suspend"; }
+    Mod+Shift+L repeat=false { spawn "systemctl" "suspend"; }
 
     Mod+M { maximize-column; }
     Mod+Shift+F { fullscreen-window; }
@@ -48,9 +48,22 @@ binds {
     Mod+Shift+S { move-column-to-workspace-up; }
     Mod+Shift+H { move-column-right-or-to-monitor-right; }
 
+    Mod+BracketLeft { consume-or-expel-window-left; }
+    Mod+BracketRight { consume-or-expel-window-right; }
+
     Mod+Minus { set-column-width "-10%"; }
     Mod+Equal { set-column-width "+10%"; }
 
+    Mod+R { switch-preset-column-width; }
+
+    Mod+Shift+3 { screenshot-screen; }
+    Mod+Ctrl+Shift+3 { screenshot-screen write-to-disk=false; }
+
+    Mod+Shift+4 { screenshot; }
+    Mod+Ctrl+Shift+4 { screenshot; }
+
+    Mod+Shift+5 { screenshot-window; }
+    Mod+Ctrl+Shift+5 { screenshot-window write-to-disk=false; }
 }
 
 input {
@@ -96,8 +109,15 @@ layout {
         width 2
     }
     shadow { off; }
+
+    always-center-single-column
+    center-focused-column "on-overflow"
     default-column-width { proportion 0.5; }
-    center-focused-column "never"
+    preset-column-widths {
+        proportion 0.33333
+        proportion 0.5
+        proportion 0.66667
+    }
 }
 
 cursor {
