@@ -18,7 +18,6 @@ environment {
     XMODIFIERS "@im=fcitx"
 }
 
-// spawn-at-startup "swww-daemon"
 spawn-at-startup "awww-daemon"
 spawn-at-startup "fcitx" "-D"
 spawn-at-startup "vesktop" "--start-minimized" "--ozone-platform=wayland" "--enable-wayland-ime" "--wayland-text-input-version=3"
@@ -31,6 +30,8 @@ binds {
     Mod+Return { spawn "alacritty"; }
 
     Mod+Shift+Q { quit; }
+
+    Mod+Shift+L { spawn "systemctl" "suspend"; }
 
     Mod+M { maximize-column; }
     Mod+Shift+F { fullscreen-window; }
