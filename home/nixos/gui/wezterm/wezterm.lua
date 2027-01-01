@@ -2,7 +2,7 @@ local wezterm = require "wezterm"
 local darwin = wezterm.target_triple:find("darwin")
 local linux = wezterm.target_triple:find("linux")
 
-wezterm.add_to_config_reload_watch_list(wezterm.config_dir .. "/colors/matugen_theme.toml")
+wezterm.add_to_config_reload_watch_list(wezterm.config_dir .. "/colors/my-theme.toml")
 
 local config = {}
 
