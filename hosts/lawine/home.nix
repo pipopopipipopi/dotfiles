@@ -1,6 +1,7 @@
 {
   imports = [
-    ../../home/themes/oreore
+    ../../home/theme
+    # ../../home/theme/oreore
     ../../home/common/cli
     ../../home/common/gui
     ../../home/nixos/cli

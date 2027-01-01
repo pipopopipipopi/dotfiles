@@ -1,0 +1,32 @@
+{ theme, themeLib }:
+let
+  list = builtins.concatStringsSep ", " [
+    theme.role.fg-main
+    theme.role.bg-dim
+    theme.role.bg-main
+    theme.role.fg-border
+    theme.role.fg-dim
+    theme.role.bg-alt
+    theme.role.fg-main
+    theme.role.bg-main
+    theme.role.fg-main
+    theme.role.bg-main
+    theme.role.bg-main
+    theme.role.fg-dim
+    theme.role.bg-region
+    theme.role.fg-main
+    theme.role.accent-0
+    theme.role.accent-1
+    theme.role.bg-dim
+    theme.role.bg-alt
+    theme.role.fg-main
+    theme.role.bg-dim
+    theme.role.fg-dim
+  ];
+in
+''
+  [ColorScheme]
+  active_colors=${list}
+  disabled_colors=${list}
+  inactive_colors=${list}
+''

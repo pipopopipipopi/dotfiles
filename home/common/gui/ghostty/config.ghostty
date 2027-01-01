@@ -1,4 +1,4 @@
-theme = oreore.conf
+theme = my-theme.conf
 
 font-feature = -calt
 font-feature = -liga

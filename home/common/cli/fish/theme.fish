@@ -1,1 +1,1 @@
-fish_config theme choose "oreore"
+fish_config theme choose "my-theme"

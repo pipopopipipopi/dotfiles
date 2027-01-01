@@ -1,8 +1,4 @@
-# theme = "rose_pine_moon_transparent"
-# theme = "my_theme"
-# theme = "washi"
-# theme = "matugen_theme"
-theme = "oreore"
+theme = "my-theme"
 
 [editor]
 line-number = "relative"

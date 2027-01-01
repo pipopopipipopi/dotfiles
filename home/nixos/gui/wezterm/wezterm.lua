@@ -32,7 +32,7 @@ config.font = wezterm.font_with_fallback {
     "Twitter Color Emoji",
 }
 
-config.color_scheme = "oreore"
+config.color_scheme = "my-theme"
 
 config.cell_widths = {
     { first = 0x2190, last = 0x21e7, width = 1 },
